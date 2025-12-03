@@ -1,0 +1,343 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: #201b2d;
+    font-size: 15px;
+    padding: 0;
+    margin: 0;
+}
+
+div, p, input, button, form, span, a, ul, li {
+    box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 900;
+}
+
+p {
+    line-height: 1.65em;
+}
+
+.site-wrapper-container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.main-hero-block {
+    background: linear-gradient(180deg, #7abbfd, #4397ed);
+    color: white;
+    padding: 40px 0px;
+}
+
+.logo-header-area {
+    margin-bottom: 30px;
+}
+
+.content-flex-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.text-info-area {
+    max-width: 50%;
+}
+
+.header-h1-animated {
+    animation: slideUp 1.2s ease-out; 
+    font-size: 36px;
+    line-height: 1.3em;
+    padding-bottom: 20px;
+}
+
+@keyframes slideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.text-info-area p {
+    font-size: 14px;
+    padding-bottom: 30px;
+}
+
+.call-to-action-btn {
+    background-color: #ff5722; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.call-to-action-btn:hover {
+    background-color: #e04e1e;
+    transform: scale(1.1);
+}
+
+.image-showcase-block img{
+    width: 80%;
+}
+
+.features-section {
+    padding-top: 50px; 
+    padding-bottom: 50px;
+}
+
+.section-h2-animated {
+    animation: scalePulse 2s infinite alternate; 
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+
+@keyframes scalePulse {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.05); 
+    }
+}
+
+.features-grid-layout {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 40px;
+    padding-bottom: 100px;
+}
+
+.feature-card-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    max-width: 30%;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.feature-card-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.feature-card-item img {
+    height: 85px;
+}
+
+.feature-card-item h3 {
+    padding-top: 30px;
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+
+.contact-form-block {
+    background: #ecf3f8;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.contact-form-block h2 {
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+
+.input-fields-group {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.input-fields-group input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.input-fields-group.input-group-animated {
+    animation: fadeIn 1.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.form-submit-btn {
+    width: 100%;
+    background-color: #ff5722; 
+    color: #fff;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, border-radius 0.3s ease;
+}
+
+.form-submit-btn:hover {
+    background-color: #e04e1e;
+    border-radius: 10px;
+}
+
+.page-footer-block {
+    background: linear-gradient(180deg, #7abbfd, #4397ed);
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.page-footer-block p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+@media (max-width: 992px) {
+    .header-h1-animated {
+        font-size: 30px;
+    }
+    
+    .content-flex-box {
+        gap: 30px;
+    }
+
+    .image-showcase-block img {
+        max-width: 90%;
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .site-wrapper-container {
+        max-width: 100%;
+        padding: 0 15px;
+    }
+    
+    .content-flex-box {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    
+    .text-info-area {
+        max-width: 100%;
+    }
+
+    .call-to-action-btn {
+        margin: 20px auto 30px;
+    }
+
+    .image-showcase-block img {
+        width: 60%;
+        margin: 0 auto;
+    }
+    
+    .features-grid-layout {
+        flex-direction: column;
+        align-items: center;
+        padding-top: 20px;
+        padding-bottom: 50px;
+    }
+    
+    .feature-card-item {
+        max-width: 90%;
+        margin-bottom: 30px;
+    }
+    
+    .input-fields-group {
+        max-width: 100%;
+    }
+    
+    .input-fields-group input,
+    .form-submit-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .header-h1-animated {
+        font-size: 24px;
+    }
+
+    .section-h2-animated,
+    .contact-form-block h2 {
+        font-size: 20px;
+    }
+    
+    .main-hero-block,
+    .contact-form-block {
+        padding: 20px 0;
+    }
+
+    .features-section {
+        padding-top: 20px;
+    }
+
+    .logo-header-area img {
+        width: 100px;
+    }
+}
+
+.product-order-block {
+    background: #f4f9fc;
+    padding: 80px 0;
+    text-align: center;
+    border-bottom: 2px solid white;
+}
+
+.product-order-block h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    transition: color 0.3s ease;
+}
+
+.product-order-block label {
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #4397ed;
+}
+
+.error-text {
+    display: block;
+    text-align: left;
+    color: red;
+    font-size: 12px;
+    height: 15px;
+    margin-bottom: 5px;
+}
+
+.custom-select {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 5px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: white;
+}
+
+.product-order-block input {
+    margin-bottom: 5px;
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Company</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    
+    <link rel="stylesheet" href="css/main.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="main-hero-block">
+        <div class="site-wrapper-container">
+            <div class="logo-header-area">
+                <img src="img/logo.png" class="animate__animated animate__zoomIn">
+            </div>
+            <div class="content-flex-box">
+                <div class="text-info-area">
+                    <h1 class="header-h1-animated">С помощью нас<br>вы сможете создать то, о чем желаете!</h1>
+                    <p>Наши возможности + опыт позволят Вам достичь<br>огромного успеха. Мы верим в вас! И знаем это<br>на все 100%. Вас не остановить!</p>
+                    <button class="call-to-action-btn">Узнать больше...</button>
+                </div>
+                <div class="image-showcase-block">
+                    <img src="img/header-img.png" class="animate__animated animate__fadeInRight">
+                </div>
+            </div>
+        </div>    
+    </section>
+    
+    <section class="features-section">
+        <div class="site-wrapper-container">
+            <h2 class="section-h2-animated">Что Вам необходимо?</h2>
+            <div class="features-grid-layout">
+                <div class="feature-card-item">
+                    <img src="img/f3.png" alt="">
+                    <h3>Первый блок</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur<br>adipisicing elit</p>
+                </div>
+                <div class="feature-card-item">
+                    <img src="img/f4.png" alt="">
+                    <h3>Второй блок</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur<br>adipisicing elit</p>
+                </div>
+                <div class="feature-card-item">
+                    <img src="img/f5.png" alt="">
+                    <h3>Третий блок</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur<br>adipisicing elit</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-order-block">
+        <div class="site-wrapper-container">
+            <h2 id="orderTitle">Форма заказа продукта или услуги</h2>
+            
+            <form id="productForm" novalidate>
+                <div class="input-fields-group">
+                    <label for="prodName">Ваше имя:</label>
+                    <input type="text" id="prodName" placeholder="Введите имя">
+                    <span id="errorName" class="error-text"></span>
+
+                    <label for="prodPhone">Телефон:</label>
+                    <input type="text" id="prodPhone" placeholder="xxx-xxx-xxx">
+                    <span id="errorPhone" class="error-text"></span>
+
+                    <label for="prodQuantity">Количество:</label>
+                    <input type="number" id="prodQuantity" placeholder="Например: 1">
+                    <span id="errorQuantity" class="error-text"></span>
+
+                    <label for="payMethod">Способ оплаты:</label>
+                    <select id="payMethod" class="custom-select">
+                        <option value="">Выберите...</option>
+                        <option value="Карта">Карта</option>
+                        <option value="Наличные">Наличные</option>
+                    </select>
+                    <span id="errorPay" class="error-text"></span>
+
+                    <button id="btnSendProduct" class="form-submit-btn">Оформить заказ</button>
+                </div>
+            </form>
+            <div id="resultOutput" style="margin-top: 20px; font-weight: bold;"></div>
+        </div>
+    </section>
+    <section class="contact-form-block">
+        <div class="site-wrapper-container">
+            <h2>Форма заказа обратного звонка</h2>
+            <form action="#" method="get">
+                <div class="input-fields-group input-group-animated">
+                    <input type="text" id="name" required minlength="2" placeholder="Имя"><br>
+                    
+                    <input type="email" id="email" required placeholder="Введите свой Email"><br>
+                    
+                    <input type="tel" id="tel" required pattern="[0-9]{10,12}" placeholder="Телефон (только цифры)"><br>
+                    
+                    <input type="text" id="theme" required placeholder="Какая тема Вас интересует?"><br>
+                    
+                    <button class="form-submit-btn">Отправить вопрос!</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class="page-footer-block">
+        <div class="site-wrapper-container">
+            <p>© Все на этом сайте защищено</p>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
